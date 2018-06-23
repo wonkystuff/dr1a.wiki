@@ -6,7 +6,7 @@ dr1.a is a simple drone synthesiser based around an ATTiny85 microcontroller. Th
 
 ### This is firmware, so what's the hardware?
 
-The _dr1.a_ firmware runs on the *WonkyStuff _core1_* PCB if you like, or on a breadboard. PCBs/kits will be available if interest is shown outside of the half-dozen people I know are interested. Drop me a message.
+The _dr1.a_ firmware runs on the *WonkyStuff _core1_* PCB if you like, or on a breadboard (schematic is in the repo). PCBs/kits will be available if interest is shown outside of the half-dozen people I know are interested. Drop me a message.
 
 ### Why dr1.a?
 
